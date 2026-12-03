@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Milli Centh — Personal Portfolio</title>
+  <meta name="description" content="Personal portfolio of Milli Centh: about, skills, featured projects, and ways to get in touch.">
+  <meta name="author" content="Milli Centh">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#6d28d9" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0f0b1a" media="(prefers-color-scheme: dark)">
+  <link rel="canonical" href="https://githubbest729.github.io/Milliko/">
+
+  <!-- Manifest (relative so it works under /Milliko/ and on a root domain) -->
+  <link rel="manifest" href="manifest.webmanifest">
+
+  <!-- Icons -->
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="16x16" href="icons/favicon-16x16.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="48x48" href="icons/favicon-48x48.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+
+  <!-- Apple PWA -->
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Milli Centh">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+
+  <!-- Microsoft tiles -->
+  <meta name="msapplication-TileColor" content="#6d28d9">
+  <meta name="msapplication-TileImage" content="icons/mstile-150x150.png">
+  <meta name="msapplication-config" content="browserconfig.xml">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Milli Centh">
+  <meta property="og:title" content="Milli Centh — Personal Portfolio">
+  <meta property="og:description" content="About, skills, featured projects, and contact links for Milli Centh.">
+  <meta property="og:url" content="https://githubbest729.github.io/Milliko/">
+  <meta property="og:image" content="https://raw.githubusercontent.com/githubbest729/Milliko/main/miliko.png">
+  <meta property="og:image:alt" content="Portrait of Milli Centh">
+  <meta property="og:locale" content="en_US">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Milli Centh — Personal Portfolio">
+  <meta name="twitter:description" content="About, skills, featured projects, and contact links for Milli Centh.">
+  <meta name="twitter:image" content="https://raw.githubusercontent.com/githubbest729/Milliko/main/miliko.png">
+
+  <!-- Theme: set before first paint to avoid a flash -->
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('mc-theme');
+        var dark = window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches;
+        document.documentElement.setAttribute('data-theme', saved || (dark ? 'dark' : 'light'));
+      } catch (e) {}
+    })();
+  </script>
+
+  <link rel="preload" as="image" href="assets/images/miliko.png" fetchpriority="high">
+  <link rel="stylesheet" href="styles.css">
+
+  <noscript><style>.splash{display:none!important}.reveal{opacity:1!important;transform:none!important}</style></noscript>
+
+  <!-- JSON-LD Person schema -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Milli Centh",
+    "url": "https://githubbest729.github.io/Milliko/",
+    "image": "https://raw.githubusercontent.com/githubbest729/Milliko/main/miliko.png",
+    "sameAs": [
+      "https://www.facebook.com/millicenthluyas.smith",
+      "https://github.com/githubbest729/Milliko"
+    ]
+  }
+  </script>
+</head>
+<body>
+  <!-- Splash (see also loading.html for the standalone version) -->
+  <div id="splash" class="splash" role="status" aria-live="polite">
+    <div class="splash__ring" aria-hidden="true"></div>
+    <p class="splash__text">Loading Milli Centh&rsquo;s portfolio&hellip;</p>
+  </div>
+
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <div id="offline-banner" class="offline-banner" role="status" aria-live="polite" hidden>
+    You&rsquo;re offline. Showing the saved version of this site.
+  </div>
+
+  <header class="site-header" id="top">
+    <div class="container nav">
+      <a class="brand" href="#top" aria-label="Milli Centh — home">
+        <span class="brand__mark" aria-hidden="true">MC</span>
+        <span class="brand__name">Milli Centh</span>
+      </a>
+
+      <button class="nav__toggle" id="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Open menu">
+        <span class="nav__bars" aria-hidden="true"></span>
+      </button>
+
+      <nav id="nav-menu" class="nav__menu" aria-label="Primary">
+        <ul class="nav__list">
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#timeline">Journey</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+        <div class="nav__actions">
+          <button id="install-btn" class="btn btn--small btn--accent" type="button" hidden>Install App</button>
+          <button id="theme-toggle" class="icon-btn" type="button" aria-pressed="false" aria-label="Switch to dark mode">
+            <span class="icon-btn__glyph" aria-hidden="true">🌙</span>
+          </button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <!-- HERO -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container hero__grid">
+        <div class="hero__copy reveal">
+          <p class="eyebrow">Hello, I&rsquo;m</p>
+          <h1 id="hero-title">Milli Centh</h1>
+          <p class="hero__lead" id="hero-tagline">Welcome to my personal corner of the web — who I am, what I do, and what I&rsquo;m proud of.</p>
+          <div class="hero__cta">
+            <a class="btn btn--accent" href="#projects">View my work</a>
+            <a class="btn btn--ghost" href="#contact">Get in touch</a>
+            <a class="btn btn--ghost" href="https://www.facebook.com/millicenthluyas.smith" target="_blank" rel="noopener noreferrer">Facebook&nbsp;↗</a>
+          </div>
+        </div>
+        <figure class="hero__figure reveal">
+          <div class="hero__frame">
+            <img id="hero-img"
+                 src="assets/images/miliko.png"
+                 data-fallback="https://raw.githubusercontent.com/githubbest729/Milliko/main/miliko.png"
+                 alt="Portrait of Milli Centh"
+                 width="480" height="480"
+                 fetchpriority="high" decoding="async">
+          </div>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section" aria-labelledby="about-title">
+      <div class="container narrow reveal">
+        <p class="eyebrow">About</p>
+        <h2 id="about-title">About Milli Centh</h2>
+        <div id="about-body" class="prose">
+          <p>This is a personal portfolio for Milli Centh. Edit <code>data/portfolio.json</code> to replace this introduction with your own story.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="section section--alt" aria-labelledby="skills-title">
+      <div class="container reveal">
+        <p class="eyebrow">Strengths</p>
+        <h2 id="skills-title">Skills &amp; Highlights</h2>
+        <ul id="skills-list" class="chips" aria-label="Skills"></ul>
+        <div id="highlights" class="cards cards--3"></div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="section" aria-labelledby="projects-title">
+      <div class="container reveal">
+        <p class="eyebrow">Showcase</p>
+        <h2 id="projects-title">Featured Projects</h2>
+
+        <div class="toolbar">
+          <label class="search" for="project-search">
+            <span class="visually-hidden">Search projects</span>
+            <input id="project-search" type="search" placeholder="Search projects…" autocomplete="off">
+          </label>
+          <div id="project-filters" class="filters" role="group" aria-label="Filter projects by tag"></div>
+        </div>
+
+        <p id="project-status" class="muted" role="status" aria-live="polite"></p>
+        <div id="projects-grid" class="cards cards--3"></div>
+      </div>
+    </section>
+
+    <!-- TIMELINE + TESTIMONIALS -->
+    <section id="timeline" class="section section--alt" aria-labelledby="timeline-title">
+      <div class="container reveal">
+        <p class="eyebrow">Journey</p>
+        <h2 id="timeline-title">Timeline &amp; Kind Words</h2>
+        <div class="split">
+          <ol id="timeline-list" class="timeline" aria-label="Timeline"></ol>
+          <div id="testimonials" class="testimonials" aria-label="Testimonials"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section" aria-labelledby="contact-title">
+      <div class="container narrow reveal">
+        <p class="eyebrow">Contact</p>
+        <h2 id="contact-title">Let&rsquo;s connect</h2>
+        <p class="prose">The best way to reach me is on Facebook. You can also find the source of this site on GitHub.</p>
+        <ul class="socials">
+          <li><a class="btn btn--accent" href="https://www.facebook.com/millicenthluyas.smith" target="_blank" rel="noopener noreferrer">Message me on Facebook&nbsp;↗</a></li>
+          <li><a class="btn btn--ghost" href="https://github.com/githubbest729/Milliko" target="_blank" rel="noopener noreferrer">View on GitHub&nbsp;↗</a></li>
+          <li><button id="share-btn" class="btn btn--ghost" type="button" hidden>Share this site</button></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer__row">
+      <p>&copy; <span id="year">2026</span> Milli Centh. All rights reserved.</p>
+      <ul class="footer__links">
+        <li><a href="privacy-policy.html">Privacy</a></li>
+        <li><a href="terms.html">Terms</a></li>
+        <li><a href="#top">Back to top ↑</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <!-- Project modal -->
+  <dialog id="project-modal" class="modal" aria-labelledby="modal-title">
+    <form method="dialog" class="modal__close-wrap">
+      <button class="icon-btn" aria-label="Close dialog">✕</button>
+    </form>
+    <div class="modal__body">
+      <h3 id="modal-title"></h3>
+      <p id="modal-desc"></p>
+      <ul id="modal-tags" class="chips chips--small"></ul>
+      <p id="modal-link-wrap"><a id="modal-link" class="btn btn--accent" target="_blank" rel="noopener noreferrer" hidden>Open project&nbsp;↗</a></p>
+    </div>
+  </dialog>
+
+  <!-- Update toast & generic toast region -->
+  <div id="toast-region" class="toast-region" aria-live="polite" aria-atomic="false"></div>
+
+  <script src="sw-register.js" defer></script>
+  <script type="module" src="app.js"></script>
+</body>
+</html>
